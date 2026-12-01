@@ -5,8 +5,10 @@
 //
 // The review: a real one-star-review voice, a grievance only Planet Earth
 // could earn — the planet is 71% water, yet almost all of it is undrinkable
-// (about 97% is salt water) — with the punchline landing before the limit
-// does. No weather, no traffic, no Mondays.
+// (about 97% of it is salt water) — with the punchline landing before the
+// limit does. No weather, no traffic, no Mondays. The "landlord" is the
+// Sun: it set the terms 4.5 billion years ago and has never once come round
+// to fix anything. The em dash counts as one character toward the gate.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
